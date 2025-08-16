@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="/web/imagens/image 6.png" alt="Logo Uca" />
+        <div>Página inicial</div>
+        <div>Cadastro</div>
+        <div>Relatórios</div>
+      </nav>
+    </header>
+    <main>
+      <form action="/lives" method="post">
+        <label
+          >Nome do responsável: <input name="responsavel" required /> </label
+        ><br /><br />
+
+        <label
+          >Nome dos participantes:
+          <input
+            name="participantes"
+            required
+            placeholder="Ana, João, Maria"
+          /> </label
+        ><br /><br />
+
+        <label
+          >Linha do sistema:
+          <select name="linha" required>
+            <option value="" selected disabled>Selecione</option>
+            <option value="Contabil">Contabil</option>
+            <option value="erp">Erp</option>
+            <option value="Varejo">Varejo</option>
+          </select> </label
+        ><br /><br />
+
+        <label
+          >Sistema:
+          <select name="sistema" required>
+            <option value="" selected disabled>Selecione</option>
+            <option value="Departamento Pessoal">Departamento Pessoal</option>
+            <option value="Fiscal">Fiscal</option>
+            <option value="Bimer">Bimer</option>
+            <option value="Moda">Moda</option>
+            <option value="Shop">Shop</option>
+          </select> </label
+        ><br /><br />
+
+        <label
+          >Plataforma:
+          <select name="plataforma" required>
+            <option value="" selected disabled>Selecione</option>
+            <option value="Youtube">Youtube</option>
+            <option value="Vimeo">Vimeo</option>
+          </select></label
+        ><br /><br />
+
+        <label
+          >Link do vídeo:
+          <input
+            name="link"
+            type="url"
+            required
+            placeholder="https://..."
+          /> </label
+        ><br /><br />
+
+        <button type="submit">Gravar</button>
+      </form>
+    </main>
+  </body>
+</html>
