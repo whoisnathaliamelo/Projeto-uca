@@ -18,52 +18,64 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="header-nav">
-      <nav>
-        <img src="/web/imagens/image 6.png" alt="Logo Uca" />
-        <div>Página inicial</div>
-        <div>Cadastro</div>
-        <div>Relatórios</div>
+    <header>
+      <nav class="header-nav">
+        <img src="/web/imagens/image 6.png" alt="Logo Uca" class="logo-uca"/>
+        <div class="main-nav" style = "font-weight: 600";>Página inicial</div>
+        <div class="main-nav">Cadastro</div>
+        <div class="main-nav">Relatórios</div>
       </nav>
     </header>
-    <section>
-      <div>
+    <div>
+    <section class="main-section">
+        <div class= "date-filter">
         <span>Período</span>
-        <input type="date" />
+        <input type="date"  />
         <span>à</span>
         <input type="date" />
-      </div>
-      <div>
-        <span class="material-symbols-outlined"> search </span
-        ><input type="text" placeholder="Procurar" />
-      </div>
+    </div>
+    <div class="search">
+        <span class="material-symbols-outlined"> search </span>
+        <input type="text" placeholder="Procurar" />
+        </div>
     </section>
     <main>
-      <table>
+      <table class="main-table">
         <thead>
           <tr>
             <th>
+                <div class="filter">
               Nome do responsável
-              <span class="material-symbols-outlined"> filter_alt </span>
+              <span class="material-symbols-outlined filter" > filter_alt </span>
+            </div>
             </th>
             <th>
+                <div class="filter">
               Nome dos participantes
               <span class="material-symbols-outlined"> filter_alt </span>
+              </div>
             </th>
             <th>
+                <div class="filter">
               Linha do sistema
               <span class="material-symbols-outlined"> filter_alt </span>
+              </div>
             </th>
             <th>
+                <div class="filter">
               Sistema
               <span class="material-symbols-outlined"> filter_alt </span>
+              </div>
             </th>
             <th>
+                <div class="filter">
               Plataforma<span class="material-symbols-outlined">
                 filter_alt
               </span>
+              </div>
             </th>
             <th>Link do vídeo</th>
+        <th>Editar</th>
           </tr>
         </thead>
         <tbody id="lista"></tbody>
@@ -94,6 +106,7 @@
             plataforma: "Youtube",
             link: "https://www.youtube.com/watch?v=-EPNpad5wk0",
           },
+          
         ];
         const tbody = document.getElementById("lista");
         for (let i = 0; i < lives.length; i++) {
@@ -106,9 +119,12 @@
                 <td>${item.linha}</td>
                 <td>${item.sistema}</td>
                 <td>${item.plataforma}</td>
-                <td><a href="${item.link}" target="_blank">Abrir vídeo</a><span class="material-symbols-outlined">
+                <td><a href="${item.link}" class= "link-video" target="_blank">Abrir vídeo</a></td>
+                <td>
+                    <span class="material-symbols-outlined">
                 edit
-                </span></td>
+                </span>
+                </td>
                 </tr>`;
         }
       </script>
