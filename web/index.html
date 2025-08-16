@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uca</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="/web/imagens/image 6.png" alt="Logo Uca" />
+        <div>Página inicial</div>
+        <div>Cadastro</div>
+        <div>Relatórios</div>
+      </nav>
+    </header>
+    <section>
+      <div>
+        <span>Período</span>
+        <input type="date" />
+        <span>à</span>
+        <input type="date" />
+      </div>
+      <div>
+        <input type="text" placeholder="Procurar" />
+      </div>
+    </section>
+    <main>
+      <table>
+        <thead>
+          <tr>
+            <th>Nome do responsável</th>
+            <th>Nome dos participantes</th>
+            <th>Linha do sistema</th>
+            <th>Sistema</th>
+            <th>Plataforma</th>
+            <th>Link do vídeo</th>
+          </tr>
+        </thead>
+        <tbody id="lista"></tbody>
+      </table>
+      <script>
+        const lives = [
+          {
+            responsavel: "Nathália Melo",
+            participantes: ["Nathália Melo"],
+            linha: "Pack",
+            sistema: "Departamento Pessoal",
+            plataforma: "Youtube",
+            link: "https://www.youtube.com/watch?v=-EPNpad5wk0",
+          },
+          {
+            responsavel: "David Alvarez",
+            participantes: ["David Alvarez", "Maria Souza"],
+            linha: "Pack",
+            sistema: "Fiscal",
+            plataforma: "Youtube",
+            link: "https://www.youtube.com/watch?v=-EPNpad5wk0",
+          },
+          {
+            responsavel: "Nathália Melo",
+            participantes: ["Nathália Melo", "João Lima", "Ana"],
+            linha: "Pack",
+            sistema: "Departamento Pessoal",
+            plataforma: "Youtube",
+            link: "https://www.youtube.com/watch?v=-EPNpad5wk0",
+          },
+        ];
+        const tbody = document.getElementById("lista");
+        for (let i = 0; i < lives.length; i++) {
+          const item = lives[i];
+          const participantesTexto = item.participantes.join(", "); // junta o array em uma string
+          tbody.innerHTML += `
+            <tr>
+                <td>${item.responsavel}</td>
+                <td>${participantesTexto}</td>
+                <td>${item.linha}</td>
+                <td>${item.sistema}</td>
+                <td>${item.plataforma}</td>
+                <td><a href="${item.link}" target="_blank">Abrir vídeo</a></td>
+                </tr>`;
+        }
+      </script>
+    </main>
+  </body>
+</html>
