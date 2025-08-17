@@ -1,26 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Relatórios</title>
-</head>
-<body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/web/styles/relatorios.css" />
+    <link rel="stylesheet" href="/web/styles/global.css" />
+    <script src="/web/src/relatorios.js" defer></script>
+  </head>
+  <body>
     <header>
-      <nav>
-        <img src="/web/imagens/image 6.png" alt="Logo Uca" />
-        <div>Página inicial</div>
-        <div>Cadastro</div>
-        <div>Relatórios</div>
+      <nav class="header-nav">
+        <img src="/web/imagens/image 6.png" alt="Logo Uca" class="logo-uca" />
+        <a href="pagina-inicial.html" class="main-nav">Página inicial</a>
+        <a href="cadastro.html" class="main-nav">Cadastro</a>
+        <a href="relatorios.html" class="main-nav" style="font-weight: 600">Relatórios</a>
       </nav>
     </header>
-    <main>
-        <div>
-        <input name="Usuario" placeholder="Usuário" required>
-        <div><input type="checkbox">Todas as lives que o usuário participou</div>
-        <div><input type="checkbox">Todas as lives que o usuário foi responsável</div>
-    </div>
-    <button type="submit">Gerar</button>
+
+    <main class="main-report">
+      <div class="report-wrapper">
+        <label class="label-form-title">Gerar relatório</label>
+
+        <label class="label-form" for="usuarioInput">Usuário:</label>
+        <input id="usuarioInput" name="Usuario" required />
+
+        <div class="input-report">
+          <input id="cbParticipou" type="checkbox" />
+          <label for="cbParticipou">Todas as lives que o usuário participou</label>
+        </div>
+
+        <div class="input-report">
+          <input id="cbResponsavel" type="checkbox" />
+          <label for="cbResponsavel">Todas as lives que o usuário foi responsável</label>
+        </div>
+
+        <div class="btn-wrapper">
+          <button type="button" class="btn-gerar" id="btnGerarCsv">Gerar</button>
+        </div>
+      </div>
     </main>
-</body>
+  </body>
 </html>

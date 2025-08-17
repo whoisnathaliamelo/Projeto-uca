@@ -10,22 +10,30 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="/web/styles/cadastro.css" />
+    <link rel="stylesheet" href="/web/styles/global.css" />
+    <script type="module" src="/web/src/cadastro.js"></script>
   </head>
   <body>
     <header>
       <nav class="header-nav">
         <img src="/web/imagens/image 6.png" alt="Logo Uca" class="logo-uca" />
-        <a href="index.html" class="main-nav">Página inicial </a>
+        <a href="pagina-inicial.html" class="main-nav">Página inicial </a>
         <a href="cadastro.html" class="main-nav" style="font-weight: 600" ;
           >Cadastro</a
         >
         <a href="relatorios.html" class="main-nav">Relatórios</a>
       </nav>
     </header>
-    <main class="main">
-      <div class="main-form">
-        <form action="/lives" method="post">
+    <main class="main-form">
+      <div class="form-wrapper">
+        <label class="label-form-title">Cadastro de lives</label>
+        <iframe name="hidden" style="display: none"></iframe>
+        <form
+          action="http://localhost:3000/lives"
+          method="post"
+          target="hidden"
+        >
           <label class="label-form"
             >Nome do responsável: <input name="responsavel" required /> </label
           ><br /><br />
@@ -75,10 +83,11 @@
             </select></label
           ><br /><br />
           <div class="btn-wrapper">
-          <button type="submit" class="btn-form">Gravar</button>
-        </div>
+            <button type="submit" class="btn-form">Gravar</button>
+          </div>
         </form>
       </div>
     </main>
   </body>
 </html>
+

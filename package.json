@@ -1,0 +1,20 @@
+{
+  "name": "projeto-uca",
+  "version": "1.0.0",
+  "description": "projeto-uca",
+  "homepage": "https://github.com/whoisnathaliamelo/Projeto-uca#readme",
+  "bugs": {
+    "url": "https://github.com/whoisnathaliamelo/Projeto-uca/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whoisnathaliamelo/Projeto-uca.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "scripts": {
+    "start:web": "npx http-server . -p 5500",
+    "start:api": "cd api && npm start",
+    "start:all": "npm run start:web & npm run start:api"
+  }
+}

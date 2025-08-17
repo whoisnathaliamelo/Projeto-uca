@@ -1,0 +1,18 @@
+.main-report {
+  background-color: white;
+  width: clamp(280px, 22%, 560px);
+  padding: 2em;
+  border-radius: 1em;
+  margin: 20vh auto auto auto;
+}
+
+.input-report {
+  padding-top: 0.5em;
+  font-size: 0.9em;
+}
+
+.report-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: .5em;
+}

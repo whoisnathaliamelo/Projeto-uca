@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/web/styles/cadastro.css" />
+    <link rel="stylesheet" href="/web/styles/global.css" />
+    <script type="module" src="/web/src/editar.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="header-nav">
+        <img src="/web/imagens/image 6.png" alt="Logo Uca" class="logo-uca" />
+        <a href="pagina-inicial.html" class="main-nav">Página inicial </a>
+        <a href="cadastro.html" class="main-nav" style="font-weight: 600" ;
+          >Cadastro</a
+        >
+        <a href="relatorios.html" class="main-nav">Relatórios</a>
+      </nav>
+    </header>
+    <main class="main-form">
+      <div class="form-wrapper">
+        <label class="label-form-title">Cadastro de lives</label>
+        <iframe name="hidden" style="display: none"></iframe>
+        <form
+          id="form-edit"
+          action="http://localhost:3000/lives"
+          method="post"
+          target="hidden"
+        >
+        <input name="id" id="identificador" type="hidden" />
+          <label class="label-form"
+            >Nome do responsável:
+            <input name="responsavel" required id="responsavel" /> </label
+          ><br /><br />
+
+          <label class="label-form"
+            >Nome dos participantes:
+            <input
+              id="participantes"
+              name="participantes"
+              required
+              placeholder="Ana, João, Maria"
+            /> </label
+          ><br /><br />
+          <label class="label-form"
+            >Link do vídeo:
+            <input
+              id="link"
+              name="link"
+              type="url"
+              required
+              placeholder="https://..."
+            /> </label
+          ><br /><br />
+          <label class="label-form"
+            >Linha do sistema:
+            <select name="linha" required id="linha">
+              <option value="Contabil">Contabil</option>
+              <option value="erp">Erp</option>
+              <option value="Varejo">Varejo</option>
+            </select> </label
+          ><br /><br />
+
+          <label class="label-form"
+            >Sistema:
+            <select name="sistema" required id="sistema">
+              <option value="Departamento Pessoal">Departamento Pessoal</option>
+              <option value="Fiscal">Fiscal</option>
+              <option value="Bimer">Bimer</option>
+              <option value="Moda">Moda</option>
+              <option value="Shop">Shop</option>
+            </select> </label
+          ><br /><br />
+
+          <label class="label-form"
+            >Plataforma:
+            <select name="plataforma" required id="plataforma">
+              <option value="Youtube">Youtube</option>
+              <option value="Vimeo">Vimeo</option>
+            </select></label
+          ><br /><br />
+          <div class="btn-wrapper">
+            <button type="submit" class="btn-form">Gravar</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

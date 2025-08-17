@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página inicial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/web/styles/pagina-inicial.css" />
+    <link rel="stylesheet" href="/web/styles/global.css" />
+    <script type="module" src="/web/src/pagina-inicial.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav class="header-nav">
+        <img src="/web/imagens/image 6.png" alt="Logo Uca" class="logo-uca"/>
+        <a href="pagina-inicial.html" class="main-nav" style="font-weight:600;">Página inicial</a>
+        <a href="cadastro.html" class="main-nav">Cadastro</a>
+        <a href="relatorios.html" class="main-nav">Relatórios</a>
+      </nav>
+    </header>
+
+    <section class="main-section">
+      <div class="date-filter">
+        <span>Período</span>
+        <input id="startDate" type="date" />
+        <span>à</span>
+        <input id="endDate" type="date" />
+      </div>
+
+      <div class="search">
+        <span class="material-symbols-outlined">search</span>
+        <input id="searchInput" type="text" placeholder="Procurar" />
+      </div>
+
+      <button id="filterBtn" class="btn-gerar" type="button">Filtrar</button>
+    </section>
+
+    <main>
+      <table class="main-table">
+        <thead>
+          <tr>
+            <th><div class="filter">Nome do responsável</div></th>
+            <th><div class="filter">Nome dos participantes</div></th>
+            <th><div class="filter">Linha do sistema</div></th>
+            <th><div class="filter">Sistema</div></th>
+            <th><div class="filter">Plataforma</div></th>
+            <th>Link do vídeo</th>
+            <th>Editar</th>
+          </tr>
+        </thead>
+        <tbody id="lista"></tbody>
+      </table>
+    </main>
+  </body>
+</html>
